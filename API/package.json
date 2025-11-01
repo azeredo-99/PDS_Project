@@ -1,0 +1,44 @@
+{
+  "name": "api",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "jest",
+    "lint": "eslint src/** test/** --fix",
+    "secure-mode": "jest --watch",
+    "test:reset": "knex migrate:rollback --all --env test && knex migrate:latest --env test"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@eslint/js": "^9.23.0",
+    "eslint": "^9.23.0",
+    "globals": "^16.0.0",
+    "jest": "^29.7.0",
+    "supertest": "7.1.0"
+  },
+  "dependencies": {
+    "atob": "^2.1.2",
+    "bcrypt-nodejs": "0.0.3",
+    "body-parser": "^2.2.0",
+    "consign": "0.1.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "5.1.0",
+    "jwt-simple": "0.5.5",
+    "knex": "^3.1.0",
+    "node-cron": "^3.0.3",
+    "nodemailer": "^6.10.1",
+    "passport": "^0.7.0",
+    "passport-jwt": "^4.0.1",
+    "pdfkit": "^0.17.0",
+    "pg": "^8.14.1"
+  }
+}
